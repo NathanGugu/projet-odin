@@ -1,0 +1,51 @@
+<!doctype html>
+
+<html>
+
+<head>
+    <meta charset="UTF-8">
+    <title>ODIN</title>
+    <link type="text/css" rel="stylesheet" href="odin.css">
+    <script src="/socket.io/socket.io.js"></script>
+        
+    <script src="./odin.js"></script>
+</head>
+
+<main>
+    <div id="tabScores">
+        Scores : J1: 0 | J2: 0 | J3: 0
+    </div>
+
+    <div id="adversaires">
+        <section class="mainAutre">
+            <div id="paquet-j1"></div>
+            
+        </section>
+        <section class="mainAutre">
+            <div id="paquet-j2"></div>
+            
+        </section>
+    </div>
+
+    <section id="table">
+        
+        <div id="cartes-table"></div>
+    </section>
+
+    <section class="maMain">
+        <p id="monPaquet">Votre paquet</p>
+            <div id="cartes"></div>
+            
+        <aside>
+            <button id="ValiderCartes">Valider</button>
+            <button id="PasserTour">Passer</button>
+        </aside>
+
+    </section>
+    <section class="darkmode">
+        <button id="btn-darkmode"></button>
+    </section>
+    
+</main>
+    
+</html>
